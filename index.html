@@ -285,6 +285,104 @@ body{background:radial-gradient(ellipse at top,#0D2137 0%,#0B1929 50%,#07111E 10
 @keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.3;}}
 .warn-card{background:rgba(248,113,113,0.05);border:1px solid rgba(248,113,113,0.25);border-radius:12px;padding:14px;margin-bottom:10px;}
 .warn-card h4{color:var(--danger);font-size:13px;font-weight:600;margin-bottom:4px;}
+/* ===== QUEST KHUSUS ===== */
+.sp-head{background:linear-gradient(145deg,#132B45,#0C1E33);position:relative;overflow:hidden;}
+.sp-head::before{content:'';position:absolute;top:-50%;right:-10%;width:200px;height:200px;background:radial-gradient(circle,rgba(252,211,77,.14),transparent 70%);pointer-events:none;}
+.sp-head-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;position:relative;}
+.sp-title{font-size:16px;color:var(--amber);font-weight:700;}
+.sp-sub{font-size:11px;color:var(--muted);margin-top:3px;}
+.sp-total{text-align:right;flex-shrink:0;}
+.sp-total-num{font-family:'Cinzel',serif;font-size:28px;font-weight:700;color:var(--amber);line-height:1;text-shadow:0 0 18px rgba(252,211,77,.35);}
+.sp-total-lbl{font-size:10px;color:var(--muted);margin-top:4px;}
+.sp-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;position:relative;}
+.sp-seg-btn{background:rgba(0,0,0,.25);border:1px solid var(--border);color:var(--muted);padding:9px 4px;border-radius:10px;cursor:pointer;font-size:12px;font-family:'Inter',sans-serif;-webkit-tap-highlight-color:transparent;transition:all .2s;}
+.sp-seg-btn.active{background:var(--amber);border-color:var(--amber);color:#2A1A00;font-weight:600;}
+.sp-row-between{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;}
+.sp-row-between .section-title{margin-bottom:0;}
+.sp-add-btn{background:var(--amber);color:#2A1A00;border:none;border-radius:9px;padding:8px 13px;font-size:12px;font-weight:700;cursor:pointer;font-family:'Inter',sans-serif;-webkit-tap-highlight-color:transparent;}
+.sp-chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;}
+.sp-chip{display:inline-flex;align-items:center;gap:6px;background:var(--bg-d);border:1px solid var(--border);color:var(--muted);padding:5px 11px;border-radius:20px;font-size:11px;cursor:pointer;font-family:'Inter',sans-serif;-webkit-tap-highlight-color:transparent;}
+.sp-chip i{width:8px;height:8px;border-radius:50%;display:inline-block;}
+.sp-chip.active{border-color:var(--c,var(--cyan));color:var(--text);background:rgba(255,255,255,.06);}
+.sp-list{display:flex;flex-direction:column;gap:8px;}
+.sp-q{display:flex;align-items:center;gap:10px;background:rgba(0,0,0,.2);border:1px solid var(--border);border-left:4px solid var(--c);border-radius:11px;padding:10px 10px 10px 11px;transition:opacity .2s;}
+.sp-q.done{opacity:.6;}
+.sp-check{width:34px;height:34px;border-radius:50%;border:2px solid var(--c);background:transparent;color:#06111E;font-size:16px;font-weight:700;cursor:pointer;flex-shrink:0;-webkit-tap-highlight-color:transparent;transition:transform .12s;}
+.sp-check:active{transform:scale(.9);}
+.sp-check.on{background:var(--c);cursor:default;}
+.sp-q-info{flex:1;min-width:0;}
+.sp-q-title{font-size:14px;font-weight:600;color:var(--text);word-break:break-word;}
+.sp-q.done .sp-q-title{text-decoration:line-through;text-decoration-color:rgba(200,230,245,.4);}
+.sp-q-meta{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px;}
+.sp-tag{font-size:10px;padding:2px 8px;border-radius:6px;background:rgba(14,165,233,.1);border:1px solid rgba(14,165,233,.2);color:var(--cyan-l);}
+.sp-tag.lbl{background:rgba(255,255,255,.06);border-color:var(--c);color:var(--text);}
+.sp-tag.pts{background:rgba(252,211,77,.12);border-color:rgba(252,211,77,.3);color:var(--amber);}
+.sp-tag.ok{background:rgba(74,222,128,.12);border-color:rgba(74,222,128,.3);color:var(--green);}
+.sp-acts{display:flex;flex-direction:column;gap:4px;flex-shrink:0;}
+.sp-ic{background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:8px;width:30px;height:28px;font-size:12px;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.sp-empty{text-align:center;color:var(--muted);font-size:12px;padding:22px 10px;line-height:1.6;}
+.sp-empty b{display:block;font-size:30px;margin-bottom:6px;}
+/* chart */
+.sp-range{display:flex;gap:5px;}
+.sp-range button{background:var(--bg-d);border:1px solid var(--border);color:var(--muted);padding:4px 10px;border-radius:7px;font-size:11px;cursor:pointer;font-family:'Inter',sans-serif;}
+.sp-range button.active{background:var(--cyan);border-color:var(--cyan);color:#06111E;font-weight:600;}
+.sp-chart-wrap{background:rgba(0,0,0,.2);border:1px solid var(--border);border-radius:12px;padding:8px 6px 4px;}
+.sp-chart-wrap svg{width:100%;height:auto;display:block;}
+.sp-chart-note{font-size:11px;color:var(--muted);text-align:center;margin-top:8px;}
+/* riwayat */
+.sp-day{font-size:11px;color:var(--cyan-l);font-weight:600;margin:14px 0 7px;display:flex;justify-content:space-between;}
+.sp-day:first-child{margin-top:0;}
+.sp-h{background:rgba(0,0,0,.2);border:1px solid var(--border);border-left:4px solid var(--c);border-radius:10px;padding:10px 12px;margin-bottom:7px;}
+.sp-h-top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;}
+.sp-h-title{font-size:13px;font-weight:600;color:var(--text);word-break:break-word;}
+.sp-h-pts{font-size:12px;font-weight:700;color:var(--amber);flex-shrink:0;}
+.sp-h-sub{font-size:10px;color:var(--muted);margin-top:3px;}
+.sp-h-note{font-size:12px;color:var(--text);margin-top:8px;padding:8px 10px;background:rgba(255,255,255,.04);border-radius:8px;line-height:1.5;white-space:pre-wrap;word-break:break-word;}
+/* progres bertahap */
+.sp-goal{background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(0,0,0,.2));border:1px solid var(--border);border-top:3px solid var(--gc);border-radius:14px;padding:14px;margin-bottom:12px;position:relative;overflow:hidden;}
+.sp-goal::before{content:'';position:absolute;top:-60px;right:-60px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,var(--gc),transparent 70%);opacity:.12;pointer-events:none;}
+.sp-goal-head{display:flex;gap:11px;align-items:center;position:relative;}
+.sp-goal-emoji{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-size:22px;background:rgba(0,0,0,.3);border:1.5px solid var(--gc);flex-shrink:0;}
+.sp-goal-info{flex:1;min-width:0;}
+.sp-goal-title{font-size:14px;font-weight:700;color:var(--text);word-break:break-word;}
+.sp-goal-sub{font-size:11px;color:var(--muted);margin-top:3px;}
+.sp-pct{font-family:'Cinzel',serif;font-size:16px;font-weight:700;color:var(--gc);flex-shrink:0;}
+.sp-bar{height:9px;background:var(--bg-d);border-radius:6px;overflow:hidden;border:1px solid var(--border);margin:12px 0 14px;}
+.sp-bar>div{height:100%;border-radius:6px;background:linear-gradient(90deg,var(--gc),#fff8);box-shadow:0 0 10px var(--gc);transition:width .5s cubic-bezier(.22,1,.36,1);}
+.sp-steps{position:relative;}
+.sp-step{display:flex;gap:12px;position:relative;padding-bottom:12px;}
+.sp-step:last-child{padding-bottom:0;}
+.sp-step:not(:last-child)::before{content:'';position:absolute;left:14px;top:30px;bottom:-2px;width:3px;border-radius:2px;background:var(--border);}
+.sp-step.done:not(:last-child)::before{background:var(--gc);box-shadow:0 0 6px var(--gc);}
+.sp-node{width:29px;height:29px;border-radius:50%;border:2px solid var(--border-l);background:var(--bg-d);color:var(--muted);font-size:12px;font-weight:700;cursor:pointer;flex-shrink:0;z-index:1;-webkit-tap-highlight-color:transparent;transition:transform .12s;font-family:'Inter',sans-serif;}
+.sp-node:active{transform:scale(.88);}
+.sp-step.done .sp-node{background:var(--gc);border-color:var(--gc);color:#06111E;}
+.sp-step.cur .sp-node{border-color:var(--gc);color:var(--gc);animation:spPulse 1.8s infinite;}
+@keyframes spPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.0);}50%{box-shadow:0 0 0 6px rgba(255,255,255,.08),0 0 12px var(--gc);}}
+.sp-step-body{flex:1;min-width:0;background:rgba(0,0,0,.18);border:1px solid var(--border);border-radius:10px;padding:8px 11px;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.sp-step.cur .sp-step-body{border-color:var(--gc);background:rgba(255,255,255,.05);}
+.sp-step.done .sp-step-body{opacity:.65;}
+.sp-step-title{font-size:13px;color:var(--text);word-break:break-word;}
+.sp-step.done .sp-step-title{text-decoration:line-through;text-decoration-color:rgba(200,230,245,.4);}
+.sp-step-meta{font-size:10px;color:var(--muted);margin-top:3px;display:flex;gap:8px;}
+.sp-step-meta b{color:var(--amber);font-weight:600;}
+.sp-goal-done{margin-top:12px;text-align:center;font-size:12px;font-weight:600;color:var(--gc);background:rgba(255,255,255,.05);border:1px dashed var(--gc);border-radius:10px;padding:8px;}
+.sp-goal-acts{display:flex;gap:5px;margin-top:12px;justify-content:flex-end;}
+/* modal */
+.sp-sw{display:flex;gap:8px;flex-wrap:wrap;}
+.sp-sw button{width:30px;height:30px;border-radius:50%;border:2px solid transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;}
+.sp-sw button.on{border-color:#fff;box-shadow:0 0 0 2px var(--bg-p2),0 0 0 4px currentColor;}
+.sp-emo{display:flex;gap:6px;flex-wrap:wrap;}
+.sp-emo button{width:38px;height:38px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg-d);font-size:18px;cursor:pointer;}
+.sp-emo button.on{border-color:var(--amber);background:rgba(252,211,77,.12);}
+.sp-step-edit{display:flex;gap:6px;align-items:center;margin-bottom:7px;}
+.sp-step-edit .n{width:22px;text-align:center;font-size:11px;color:var(--muted);flex-shrink:0;}
+.sp-step-edit input.t{flex:1;min-width:0;}
+.sp-step-edit input.p{width:70px;flex-shrink:0;}
+.sp-step-edit .x{background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.35);color:var(--danger);border-radius:8px;width:34px;height:38px;cursor:pointer;flex-shrink:0;}
+.sp-step-edit .x:disabled{opacity:.3;}
+.sp-hint{font-size:10px;color:var(--muted);margin:-4px 0 8px;}
+.sp-q-banner{background:rgba(252,211,77,.08);border:1px solid rgba(252,211,77,.25);border-radius:10px;padding:10px 12px;margin-bottom:12px;font-size:13px;color:var(--text);}
 </style>
 </head>
 <body>
@@ -698,7 +796,7 @@ function lsGet(k,fb=null){try{const v=localStorage.getItem(LS+k);return v?JSON.p
 function lsSet(k,v){try{localStorage.setItem(LS+k,JSON.stringify(v));}catch(e){}}
 function lsDel(k){try{localStorage.removeItem(LS+k);}catch(e){}}
 
-const SYNC_KEYS=['character','quests','badges','xp_log','rewards','reflections','achiev_events','journey','rivals','finance','collectibles','quest_debts'];
+const SYNC_KEYS=['character','quests','badges','xp_log','rewards','reflections','achiev_events','journey','rivals','finance','collectibles','quest_debts','special'];
 const PENDING='liferpg_pending';
 function markPending(k){try{const p=JSON.parse(localStorage.getItem(PENDING)||'[]');if(!p.includes(k))p.push(k);localStorage.setItem(PENDING,JSON.stringify(p));}catch(e){}}
 function getPending(){try{return JSON.parse(localStorage.getItem(PENDING)||'[]');}catch(e){return[];}}
@@ -785,6 +883,7 @@ const APP={
   char:null,quests:[],badges:[],xpLog:[],rewards:[],reflections:[],
   achievEvs:[],journey:[],rivals:[],finance:[],collectibles:[],questDebts:[],
   tab:'quests',syncStatus:'idle',
+  sp:{quests:[],history:[],goals:[]},spView:'main',spFilter:'',spRange:30,spDraft:null,spDoneId:null,spNote:'',
   toasts:[],toastTimer:null,
   visStats:['body','mind','career','social','discipline'],
   chartRange:30,
@@ -901,12 +1000,13 @@ function lsLoad(){
   // migrate xpLog field names
   xpLog=xpLog.filter(e=>e&&typeof e==='object').map(e=>{if(e.statType&&!e.stat)e.stat=e.statType;return e;});
   Object.assign(APP,{char,quests,badges,xpLog,rewards,reflections,achievEvs,journey,rivals,finance,collectibles,questDebts});
+  APP.sp=spLoad();
   return noLocal;
  }catch(err){
   // Kalau ada data lama yang benar-benar rusak dan tak terduga, jangan biarkan seluruh app macet.
   // Reset ke kondisi default yang aman supaya app tetap bisa dipakai.
   console.error('lsLoad gagal, reset ke default:',err);
-  Object.assign(APP,{char:defaultChar(),quests:defaultQuests(),badges:[],xpLog:[],rewards:[],reflections:[],achievEvs:[],journey:[],rivals:initRivals(),finance:[],collectibles:[],questDebts:[]});
+  Object.assign(APP,{char:defaultChar(),quests:defaultQuests(),badges:[],xpLog:[],rewards:[],reflections:[],achievEvs:[],journey:[],rivals:initRivals(),finance:[],collectibles:[],questDebts:[],sp:{quests:[],history:[],goals:[]}});
   return true;
  }
 }
@@ -1364,7 +1464,7 @@ function renderEventBanners(evs){
 
 // --- TAB NAV ---
 const TABS=[
-  {id:'quests',icon:'⚔️',label:'Quest'},{id:'events',icon:'🎉',label:'Event'},
+  {id:'quests',icon:'⚔️',label:'Quest'},{id:'special',icon:'🌟',label:'Khusus'},{id:'events',icon:'🎉',label:'Event'},
   {id:'rivals',icon:'👥',label:'Rival'},{id:'stats',icon:'📈',label:'Statistik'},
   {id:'journey',icon:'📜',label:'Riwayat'},{id:'journal',icon:'📖',label:'Jurnal'},
   {id:'badges',icon:'🏆',label:'Trofi'},{id:'shop',icon:'🎁',label:'Hadiah'},
@@ -2345,7 +2445,7 @@ function renderBackupTab(){
   ap(ec,ap(el('h4','','📥 Download Backup')));
   ap(ec,div('','Unduh semua datamu ke file .json. Simpan di Google Drive atau folder HP sebagai cadangan.'));
   ap(ec,btn('bk-btn export','⬇️ Download Backup (.json)',()=>{
-    const keys=['character','quests','badges','xp_log','rewards','reflections','achiev_events','journey','rivals','finance','collectibles','quest_debts'];
+    const keys=['character','quests','badges','xp_log','rewards','reflections','achiev_events','journey','rivals','finance','collectibles','quest_debts','special'];
     const data={};keys.forEach(k=>{data[k]=lsGet(k);});data._at=new Date().toISOString();
     const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
     const url=URL.createObjectURL(blob);const a=document.createElement('a');
@@ -2363,7 +2463,7 @@ function renderBackupTab(){
     reader.onload=ev=>{
       try{
         const data=JSON.parse(ev.target.result);if(!data.character)throw new Error('invalid');
-        const keys=['character','quests','badges','xp_log','rewards','reflections','achiev_events','journey','rivals','finance','collectibles','quest_debts'];
+        const keys=['character','quests','badges','xp_log','rewards','reflections','achiev_events','journey','rivals','finance','collectibles','quest_debts','special'];
         keys.forEach(k=>{if(data[k]!=null){lsSet(k,data[k]);markPending(k);}});
         lsLoad();render();pushToast('✅','Data berhasil dipulihkan!','Semua progres kembali.',true);
       }catch(err){pushToast('❌','File tidak valid','Coba file backup yang lain.');}
@@ -2589,13 +2689,13 @@ function renderDeleteModal(){
   const cancelB=btn('btn btn-secondary','Batal',()=>{APP.showModal=null;render();});
   const confirmB=btn('bk-btn del','✅ Ya, Hapus Semua',async()=>{
     if(di.value!=='HAPUS')return;
-    const SYNC_KEYS2=['character','quests','badges','xp_log','rewards','reflections','achiev_events','journey','rivals','finance','collectibles','quest_debts'];
+    const SYNC_KEYS2=['character','quests','badges','xp_log','rewards','reflections','achiev_events','journey','rivals','finance','collectibles','quest_debts','special'];
     SYNC_KEYS2.forEach(k=>lsDel(k));localStorage.removeItem(PENDING);
     await clearSheets();
     // Reset APP state ke default
     APP.char=defaultChar();APP.quests=defaultQuests();APP.badges=[];
     APP.xpLog=[];APP.rewards=[];APP.reflections=[];APP.achievEvs=[];APP.journey=[];
-    APP.rivals=initRivals();APP.showModal=null;APP.syncStatus='idle';
+    APP.rivals=initRivals();APP.sp={quests:[],history:[],goals:[]};APP.showModal=null;APP.syncStatus='idle';
     render();
     pushToast('🗑️','Semua data berhasil dihapus','Website siap digunakan kembali');
   });
@@ -2606,6 +2706,385 @@ function renderDeleteModal(){
   ap(overlay,box);return overlay;
 }
 </script>
+<script>
+// ===== QUEST KHUSUS (terpisah dari quest utama; data di key 'special') =====
+const SP_COLORS=['#FB923C','#38BDF8','#A78BFA','#F472B6','#FCD34D','#4ADE80','#2DD4BF','#F87171'];
+const SP_EMOJI=['🎯','🚀','📚','💪','💼','🎨','💰','🏠','✈️','🧠'];
+const SP_FREQ=[
+  {id:'daily',label:'Harian',icon:'🔁'},{id:'weekly',label:'Mingguan',icon:'📅'},
+  {id:'once',label:'Sesekali',icon:'🎯'},{id:'free',label:'Bebas',icon:'🌀'},
+];
+function spDefault(){return{quests:[],history:[],goals:[]};}
+function spLoad(){
+  const s=lsGet('special');const a=v=>Array.isArray(v)?v:[];
+  if(!s||typeof s!=='object')return spDefault();
+  return{
+    quests:a(s.quests).filter(q=>q&&q.id),
+    history:a(s.history).filter(h=>h&&h.id),
+    goals:a(s.goals).filter(g=>g&&g.id).map(g=>({...g,steps:a(g.steps).filter(x=>x&&x.id)})),
+  };
+}
+function spSave(){lsSetSync('special',APP.sp);}
+function spEsc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function spPts(v){return Math.max(0,Math.round(Number(v)||0));}
+function spTotal(){return APP.sp.history.reduce((a,h)=>a+(Number(h.points)||0),0);}
+function spFmtDate(d){
+  const t=new Date(d+'T00:00:00Z');
+  return t.toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+}
+function spShort(d){return d?d.slice(8,10)+'/'+d.slice(5,7):'';}
+function spIsDone(q){
+  const t=todayStr();
+  if(q.freq==='daily')return q.lastDone===t;
+  if(q.freq==='weekly')return !!q.lastDone&&weekKeyWIB(q.lastDone)===weekKeyWIB(t);
+  if(q.freq==='once')return (q.doneCount||0)>0;
+  return false; // bebas: bisa diselesaikan berkali-kali
+}
+function spComplete(qid,note){
+  const q=APP.sp.quests.find(x=>x.id===qid);if(!q||spIsDone(q))return null;
+  const t=todayStr();q.lastDone=t;q.doneCount=(q.doneCount||0)+1;
+  APP.sp.history.push({id:uid(),ts:Date.now(),date:t,type:'quest',refId:q.id,title:q.title,label:q.label||'',color:q.color,points:spPts(q.points),note:(note||'').trim()});
+  spSave();return q;
+}
+function spToggleStep(gid,sid){
+  const g=APP.sp.goals.find(x=>x.id===gid);if(!g)return;
+  const s=g.steps.find(x=>x.id===sid);if(!s)return;
+  if(!s.done){
+    s.done=true;s.doneAt=todayStr();
+    APP.sp.history.push({id:uid(),ts:Date.now(),date:s.doneAt,type:'step',refId:s.id,title:s.title,label:g.title,color:g.color,points:spPts(s.points),note:''});
+    spSave();
+    if(g.steps.every(x=>x.done))pushToast('🏆','Target tuntas!',g.title+' — semua tahap selesai',true);
+    else pushToast('✅','Tahap selesai!',s.title+' • +'+spPts(s.points)+' poin');
+  }else{
+    if(!confirm('Batalkan tahap "'+s.title+'"? Poinnya akan ditarik kembali.'))return;
+    s.done=false;delete s.doneAt;
+    APP.sp.history=APP.sp.history.filter(h=>!(h.type==='step'&&h.refId===s.id));
+    spSave();render();
+  }
+}
+
+// ---------- header ----------
+function spHeader(){
+  const p=div('panel sp-head');
+  const today=todayStr();
+  const todayPts=APP.sp.history.filter(h=>h.date===today).reduce((a,h)=>a+(Number(h.points)||0),0);
+  p.innerHTML='<div class="sp-head-top"><div><div class="sp-title display">🌟 Quest Khusus</div><div class="sp-sub">Targetmu sendiri — terpisah dari quest utama</div></div>'
+    +'<div class="sp-total"><div class="sp-total-num">'+spTotal()+'</div><div class="sp-total-lbl">poin'+(todayPts?' • +'+todayPts+' hari ini':'')+'</div></div></div>';
+  const seg=div('sp-seg');
+  [['main','📋','Quest'],['history','📜','Riwayat'],['progress','🗺️','Progres']].forEach(([id,ic,lb])=>{
+    seg.appendChild(btn('sp-seg-btn'+(APP.spView===id?' active':''),ic+' '+lb,()=>{APP.spView=id;render();}));
+  });
+  p.appendChild(seg);return p;
+}
+
+// ---------- tab utama ----------
+function renderSpecialTab(){
+  if(!APP.sp)APP.sp=spDefault();
+  if(APP.spView==='history')return renderSpHistory();
+  if(APP.spView==='progress')return renderSpProgress();
+  return renderSpMain();
+}
+function renderSpMain(){
+  const w=div('');w.appendChild(spHeader());
+  const p=div('panel');
+  const top=div('sp-row-between');
+  ap(top,el('div','section-title','⚔️ Daftar Quest'),btn('sp-add-btn','＋ Quest',()=>spOpenQuest(null)));
+  p.appendChild(top);
+  const labels=[...new Set(APP.sp.quests.map(q=>q.label||'').filter(Boolean))];
+  if(APP.spFilter&&!labels.includes(APP.spFilter))APP.spFilter='';
+  if(labels.length){
+    const chips=div('sp-chips');
+    chips.appendChild(btn('sp-chip'+(!APP.spFilter?' active':''),'Semua',()=>{APP.spFilter='';render();}));
+    labels.forEach(l=>{
+      const c=(APP.sp.quests.find(q=>q.label===l)||{}).color||SP_COLORS[1];
+      const b=btn('sp-chip'+(APP.spFilter===l?' active':''),'<i style="background:'+c+'"></i>'+spEsc(l),()=>{APP.spFilter=APP.spFilter===l?'':l;render();});
+      b.style.setProperty('--c',c);chips.appendChild(b);
+    });
+    p.appendChild(chips);
+  }
+  let list=APP.sp.quests;if(APP.spFilter)list=list.filter(q=>q.label===APP.spFilter);
+  if(!list.length){
+    p.appendChild(div('sp-empty','<b>🌟</b>'+(APP.sp.quests.length?'Tidak ada quest di label ini.':'Belum ada quest khusus.<br>Tekan <b style="display:inline;font-size:inherit;">＋ Quest</b> untuk membuat targetmu sendiri.')));
+  }else{
+    const l=div('sp-list');
+    [...list].sort((a,b)=>(spIsDone(a)?1:0)-(spIsDone(b)?1:0)).forEach(q=>l.appendChild(spQuestCard(q)));
+    p.appendChild(l);
+  }
+  w.appendChild(p);
+  w.appendChild(renderSpChart());
+  return w;
+}
+function spQuestCard(q){
+  const done=spIsDone(q);const c=q.color||SP_COLORS[1];
+  const card=div('sp-q'+(done?' done':''));card.style.setProperty('--c',c);
+  const chk=btn('sp-check'+(done?' on':''),done?'✓':'',()=>{if(!done)spOpenDone(q.id);});
+  const info=div('sp-q-info');
+  const fr=SP_FREQ.find(x=>x.id===q.freq)||SP_FREQ[3];
+  let meta='<span class="sp-tag">'+fr.icon+' '+fr.label+'</span>';
+  if(q.label)meta+='<span class="sp-tag lbl">'+spEsc(q.label)+'</span>';
+  meta+='<span class="sp-tag pts">+'+spPts(q.points)+' poin</span>';
+  if(q.freq==='free'&&q.doneCount)meta+='<span class="sp-tag">×'+q.doneCount+'</span>';
+  if(done)meta+='<span class="sp-tag ok">✓ '+(q.freq==='daily'?'Selesai hari ini':q.freq==='weekly'?'Selesai minggu ini':'Tuntas')+'</span>';
+  info.innerHTML='<div class="sp-q-title">'+spEsc(q.title)+'</div><div class="sp-q-meta">'+meta+'</div>';
+  const acts=div('sp-acts');
+  ap(acts,btn('sp-ic','✏️',()=>spOpenQuest(q.id)),btn('sp-ic','🗑️',()=>{
+    if(confirm('Hapus quest "'+q.title+'"? Poin & catatan riwayat yang sudah didapat tetap tersimpan.')){
+      APP.sp.quests=APP.sp.quests.filter(x=>x.id!==q.id);spSave();render();
+    }
+  }));
+  ap(card,chk,info,acts);return card;
+}
+
+// ---------- grafik pertumbuhan ----------
+function spChartData(range){
+  const t=todayStr();const by={};
+  APP.sp.history.forEach(h=>{by[h.date]=(by[h.date]||0)+(Number(h.points)||0);});
+  const dates=Object.keys(by).sort();
+  let start;
+  if(range==='all')start=dates[0]||t;
+  else{const d=new Date(t+'T00:00:00Z');d.setUTCDate(d.getUTCDate()-(range-1));start=d.toISOString().slice(0,10);}
+  if(!dates.length)start=t;
+  else if(start<dates[0])start=dates[0]; // grafik mulai sejak quest khusus pertama dicoret
+  if(start>t)start=t;
+  let cum=0;dates.forEach(d=>{if(d<start)cum+=by[d];});
+  const pts=[];const cur=new Date(start+'T00:00:00Z');const end=new Date(t+'T00:00:00Z');let g=0;
+  while(cur<=end&&g++<4000){const k=cur.toISOString().slice(0,10);cum+=(by[k]||0);pts.push({d:k,v:cum,gain:by[k]||0});cur.setUTCDate(cur.getUTCDate()+1);}
+  if(pts.length<2)pts.unshift({d:pts[0].d,v:Math.max(0,pts[0].v-pts[0].gain),gain:0,fake:true});
+  return pts;
+}
+function renderSpChart(){
+  const p=div('panel');
+  const top=div('sp-row-between');
+  const rg=div('sp-range');
+  [[7,'7H'],[30,'30H'],['all','Semua']].forEach(([v,l])=>{
+    const b=btn(APP.spRange===v?'active':'',l,()=>{APP.spRange=v;render();});rg.appendChild(b);
+  });
+  ap(top,el('div','section-title','📈 Grafik Pertumbuhan'),rg);p.appendChild(top);
+  const pts=spChartData(APP.spRange);
+  const W=560,H=200,pl=40,pr=12,pt=16,pb=26;
+  const mx=Math.max(...pts.map(x=>x.v),0);
+  let yMax=Math.max(10,mx);const mag=Math.pow(10,Math.floor(Math.log10(yMax)));yMax=Math.ceil(yMax/mag*2)/2*mag; // pembulatan "enak dilihat"
+  if(yMax<mx)yMax=mx;
+  const X=i=>pl+i*(W-pl-pr)/(pts.length-1);
+  const Y=v=>pt+(1-v/yMax)*(H-pt-pb);
+  const line=pts.map((q,i)=>(i?'L':'M')+X(i).toFixed(1)+','+Y(q.v).toFixed(1)).join(' ');
+  const area=line+' L'+X(pts.length-1).toFixed(1)+','+(H-pb)+' L'+X(0).toFixed(1)+','+(H-pb)+' Z';
+  let s='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="spGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38BDF8" stop-opacity=".45"/><stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/></linearGradient></defs>';
+  [0,.5,1].forEach(f=>{
+    const y=Y(yMax*f);
+    s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+y+'" y2="'+y+'" stroke="#1E4068" stroke-width="1" stroke-dasharray="3 4"/>';
+    s+='<text x="'+(pl-6)+'" y="'+(y+3)+'" text-anchor="end" font-size="10" fill="#6A9BBF">'+Math.round(yMax*f)+'</text>';
+  });
+  s+='<path d="'+area+'" fill="url(#spGrad)"/><path d="'+line+'" fill="none" stroke="#67E8F9" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>';
+  pts.forEach((q,i)=>{if(q.gain>0&&pts.length<=40)s+='<circle cx="'+X(i)+'" cy="'+Y(q.v)+'" r="3" fill="#0B1929" stroke="#38BDF8" stroke-width="1.5"/>';});
+  const L=pts.length-1;
+  s+='<circle cx="'+X(L)+'" cy="'+Y(pts[L].v)+'" r="9" fill="#FCD34D" opacity=".18"/><circle cx="'+X(L)+'" cy="'+Y(pts[L].v)+'" r="4.5" fill="#FCD34D"/>';
+  // label tanggal: rata di sepanjang sumbu, maksimal 7 supaya tidak bertumpuk
+  const real=[];pts.forEach((q,i)=>{if(!q.fake)real.push(i);});
+  const k=Math.min(real.length,7);const idxs=[];
+  for(let j=0;j<k;j++){const ii=real[k===1?0:Math.round(j*(real.length-1)/(k-1))];if(!idxs.includes(ii))idxs.push(ii);}
+  const multiYear=pts[real[0]].d.slice(0,4)!==pts[L].d.slice(0,4);
+  idxs.forEach(ii=>{
+    const x=X(ii);const anc=ii===L?'end':(ii===0?'start':'middle');
+    s+='<line x1="'+x+'" x2="'+x+'" y1="'+(H-pb)+'" y2="'+(H-pb+4)+'" stroke="#2A5585"/>';
+    s+='<text x="'+x+'" y="'+(H-8)+'" text-anchor="'+anc+'" font-size="10" fill="#6A9BBF">'+spShort(pts[ii].d)+(multiYear?'/'+pts[ii].d.slice(2,4):'')+'</text>';
+  });
+  s+='</svg>';
+  const wrap=div('sp-chart-wrap',s);p.appendChild(wrap);
+  const total=spTotal();
+  p.appendChild(div('sp-chart-note',total?'Total <b style="color:var(--amber)">'+total+'</b> poin — naik setiap kamu menyelesaikan quest atau tahap.':'Selesaikan quest atau centang tahap, dan grafik ini mulai menanjak.'));
+  return p;
+}
+
+// ---------- modal quest (tambah/edit) ----------
+function spOpenQuest(id){
+  const q=id?APP.sp.quests.find(x=>x.id===id):null;
+  APP.spDraft=q?{id:q.id,title:q.title,points:q.points,freq:q.freq||'daily',label:q.label||'',color:q.color||SP_COLORS[1]}
+    :{id:null,title:'',points:10,freq:'daily',label:'',color:SP_COLORS[1]};
+  APP.showModal='spQuest';render();
+}
+function spCloseModal(){APP.showModal=null;APP.spDraft=null;render();}
+function renderSpQuestModal(){
+  const d=APP.spDraft;if(!d)return div('');
+  const overlay=div('modal-overlay');const box=div('modal-box');
+  ap(box,el('h3','',d.id?'✏️ Edit Quest Khusus':'🌟 Quest Khusus Baru'));
+  const g1=div('form-group');ap(g1,el('label','','Nama Quest'));
+  const ti=inp('',{type:'text',placeholder:'Misal: Baca 10 halaman buku',value:d.title});ti.oninput=e=>d.title=e.target.value;ap(g1,ti);
+  const g2=div('form-group');ap(g2,el('label','','Poin (kamu yang tentukan)'));
+  const pi=inp('',{type:'number',min:'0',inputmode:'numeric',value:String(d.points)});pi.oninput=e=>d.points=e.target.value;ap(g2,pi);
+  const g3=div('form-group');ap(g3,el('label','','Jadwal'));
+  const fp=div('day-pick');
+  SP_FREQ.forEach(f=>fp.appendChild(btn('day-btn'+(d.freq===f.id?' active':''),f.icon+' '+f.label,()=>{d.freq=f.id;render();})));
+  ap(g3,fp);
+  ap(g3,el('div','sp-hint','Harian: reset tiap hari • Mingguan: reset tiap minggu • Sesekali: sekali saja • Bebas: boleh berkali-kali'));
+  g3.lastChild.style.marginTop='7px';
+  const g4=div('form-group');ap(g4,el('label','','Label (untuk mengelompokkan, opsional)'));
+  const labels=[...new Set(APP.sp.quests.map(q=>q.label||'').filter(Boolean))];
+  const li=inp('',{type:'text',placeholder:'Misal: Kesehatan, Belajar, Proyek',value:d.label,list:'spLabels'});
+  li.oninput=e=>d.label=e.target.value;
+  li.onchange=e=>{ // label yang sudah ada otomatis pakai warna yang sama
+    const ex=APP.sp.quests.find(q=>q.label===e.target.value.trim()&&q.id!==d.id);
+    if(ex&&ex.color&&ex.color!==d.color){d.color=ex.color;render();}
+  };
+  ap(g4,li,el('datalist','',labels.map(l=>'<option value="'+spEsc(l)+'">').join(''),{id:'spLabels'}));
+  const g5=div('form-group');ap(g5,el('label','','Warna'));
+  const sw=div('sp-sw');
+  SP_COLORS.forEach(c=>{const b=btn(d.color===c?'on':'','',()=>{d.color=c;render();});b.style.background=c;b.style.color=c;sw.appendChild(b);});
+  ap(g5,sw);
+  const actions=div('modal-actions');
+  ap(actions,btn('btn btn-secondary','Batal',spCloseModal),btn('btn btn-primary',d.id?'Simpan':'Tambah',()=>{
+    const title=(d.title||'').trim();
+    if(!title){pushToast('⚠️','Nama quest masih kosong','Isi dulu nama quest-nya');return;}
+    const data={title,points:spPts(d.points),freq:d.freq,label:(d.label||'').trim(),color:d.color};
+    if(d.id){const q=APP.sp.quests.find(x=>x.id===d.id);if(q)Object.assign(q,data);}
+    else APP.sp.quests.push({id:uid(),createdAt:todayStr(),doneCount:0,lastDone:null,...data});
+    spSave();APP.showModal=null;APP.spDraft=null;
+    pushToast('🌟',d.id?'Quest diperbarui':'Quest ditambahkan',title);
+  }));
+  ap(box,g1,g2,g3,g4,g5,actions);
+  overlay.onclick=e=>{if(e.target===overlay)spCloseModal();};
+  ap(overlay,box);return overlay;
+}
+
+// ---------- modal selesai + catatan ----------
+function spOpenDone(id){APP.spDoneId=id;APP.spNote='';APP.showModal='spDone';render();}
+function renderSpDoneModal(){
+  const q=APP.sp.quests.find(x=>x.id===APP.spDoneId);if(!q)return div('');
+  const overlay=div('modal-overlay');const box=div('modal-box');
+  ap(box,el('h3','','✅ Selesaikan Quest'));
+  ap(box,div('sp-q-banner','<b>'+spEsc(q.title)+'</b><br><span style="color:var(--amber);font-size:12px;">+'+spPts(q.points)+' poin</span>'));
+  const g=div('form-group');ap(g,el('label','','Catatan (opsional) — akan tersimpan di Riwayat'));
+  const ta=el('textarea','',null,{rows:'4',placeholder:'Apa yang kamu kerjakan? Bagaimana rasanya? Ada kendala?'});
+  ta.value=APP.spNote;ta.oninput=e=>APP.spNote=e.target.value;ap(g,ta);
+  const actions=div('modal-actions');
+  ap(actions,btn('btn btn-secondary','Batal',()=>{APP.showModal=null;APP.spDoneId=null;render();}),btn('btn btn-primary','Selesai +'+spPts(q.points),()=>{
+    const done=spComplete(q.id,APP.spNote);APP.showModal=null;APP.spDoneId=null;
+    if(done)pushToast('⭐','Quest selesai!',q.title+' • +'+spPts(q.points)+' poin');else render();
+  }));
+  ap(box,g,actions);
+  overlay.onclick=e=>{if(e.target===overlay){APP.showModal=null;APP.spDoneId=null;render();}};
+  ap(overlay,box);return overlay;
+}
+
+// ---------- riwayat ----------
+function renderSpHistory(){
+  const w=div('');w.appendChild(spHeader());
+  const p=div('panel');
+  p.appendChild(el('div','section-title','📜 Riwayat Catatan'));
+  const items=[...APP.sp.history].sort((a,b)=>(b.ts||0)-(a.ts||0));
+  if(!items.length){
+    p.appendChild(div('sp-empty','<b>📜</b>Belum ada riwayat.<br>Catatan & poin muncul di sini setiap kamu menyelesaikan quest atau tahap.'));
+  }else{
+    let last='';
+    items.forEach(h=>{
+      if(h.date!==last){
+        last=h.date;
+        const sum=items.filter(x=>x.date===h.date).reduce((a,x)=>a+(Number(x.points)||0),0);
+        p.appendChild(div('sp-day','<span>'+spFmtDate(h.date)+'</span><span style="color:var(--amber)">+'+sum+' poin</span>'));
+      }
+      const c=h.color||SP_COLORS[1];
+      const card=div('sp-h');card.style.setProperty('--c',c);
+      const tm=h.ts?new Date(h.ts).toLocaleTimeString('id-ID',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Jakarta'}).replace('.',':'):'';
+      const sub=(h.type==='step'?'🗺️ Tahap • ':'⚔️ Quest • ')+(h.label?spEsc(h.label)+' • ':'')+tm;
+      card.innerHTML='<div class="sp-h-top"><div class="sp-h-title">'+spEsc(h.title)+'</div><div class="sp-h-pts">+'+(Number(h.points)||0)+'</div></div><div class="sp-h-sub">'+sub+'</div>'
+        +(h.note?'<div class="sp-h-note">'+spEsc(h.note)+'</div>':'');
+      p.appendChild(card);
+    });
+  }
+  w.appendChild(p);return w;
+}
+
+// ---------- progres bertahap ----------
+function renderSpProgress(){
+  const w=div('');w.appendChild(spHeader());
+  const p=div('panel');
+  const top=div('sp-row-between');
+  ap(top,el('div','section-title','🗺️ Target Bertahap'),btn('sp-add-btn','＋ Target',()=>spOpenGoal(null)));
+  p.appendChild(top);
+  p.appendChild(div('sp-hint','Pecah target besar jadi tahap kecil. Centang tiap tahap untuk mengambil poinnya.'));
+  if(!APP.sp.goals.length)p.appendChild(div('sp-empty','<b>🗺️</b>Belum ada target bertahap.<br>Buat satu, lalu pecah jadi langkah-langkah kecil.'));
+  w.appendChild(p);
+  APP.sp.goals.forEach(g=>w.appendChild(spGoalCard(g)));
+  return w;
+}
+function spGoalCard(g){
+  const steps=g.steps||[];const c=g.color||SP_COLORS[2];
+  const dn=steps.filter(s=>s.done).length;const pct=steps.length?Math.round(dn/steps.length*100):0;
+  const all=steps.reduce((a,s)=>a+spPts(s.points),0);const got=steps.filter(s=>s.done).reduce((a,s)=>a+spPts(s.points),0);
+  const complete=steps.length>0&&dn===steps.length;
+  const card=div('sp-goal');card.style.setProperty('--gc',c);
+  const head=div('sp-goal-head');
+  head.innerHTML='<div class="sp-goal-emoji">'+spEsc(g.emoji||'🎯')+'</div><div class="sp-goal-info"><div class="sp-goal-title">'+spEsc(g.title)+'</div><div class="sp-goal-sub">'+dn+'/'+steps.length+' tahap • '+got+'/'+all+' poin</div></div><div class="sp-pct">'+pct+'%</div>';
+  card.appendChild(head);
+  card.appendChild(div('sp-bar','<div style="width:'+pct+'%"></div>'));
+  const list=div('sp-steps');
+  const curIdx=steps.findIndex(s=>!s.done);
+  steps.forEach((s,i)=>{
+    const row=div('sp-step'+(s.done?' done':'')+(i===curIdx?' cur':''));
+    const tog=()=>spToggleStep(g.id,s.id);
+    const node=btn('sp-node',s.done?'✓':String(i+1),tog);
+    const body=div('sp-step-body','<div class="sp-step-title">'+spEsc(s.title)+'</div><div class="sp-step-meta"><b>+'+spPts(s.points)+' poin</b>'+(s.done&&s.doneAt?'<span>✓ '+spShort(s.doneAt)+'</span>':i===curIdx?'<span>▶ tahap berikutnya</span>':'')+'</div>');
+    body.onclick=tog;
+    ap(row,node,body);list.appendChild(row);
+  });
+  card.appendChild(list);
+  if(complete)card.appendChild(div('sp-goal-done','🏆 Target tuntas! Semua tahap selesai.'));
+  const acts=div('sp-goal-acts');
+  ap(acts,btn('sp-ic','✏️',()=>spOpenGoal(g.id)),btn('sp-ic','🗑️',()=>{
+    if(confirm('Hapus target "'+g.title+'"? Poin yang sudah didapat tetap tersimpan di riwayat.')){
+      APP.sp.goals=APP.sp.goals.filter(x=>x.id!==g.id);spSave();render();
+    }
+  }));
+  card.appendChild(acts);return card;
+}
+function spOpenGoal(id){
+  const g=id?APP.sp.goals.find(x=>x.id===id):null;
+  APP.spDraft=g?{id:g.id,title:g.title,emoji:g.emoji||'🎯',color:g.color||SP_COLORS[2],steps:g.steps.map(s=>({...s}))}
+    :{id:null,title:'',emoji:'🎯',color:SP_COLORS[2],steps:[{id:uid(),title:'',points:10,done:false},{id:uid(),title:'',points:10,done:false},{id:uid(),title:'',points:10,done:false}]};
+  APP.showModal='spGoal';render();
+}
+function renderSpGoalModal(){
+  const d=APP.spDraft;if(!d)return div('');
+  const overlay=div('modal-overlay');const box=div('modal-box');
+  ap(box,el('h3','',d.id?'✏️ Edit Target Bertahap':'🗺️ Target Bertahap Baru'));
+  const g1=div('form-group');ap(g1,el('label','','Target Besar'));
+  const ti=inp('',{type:'text',placeholder:'Misal: Selesaikan skripsi, Lari 10K',value:d.title});ti.oninput=e=>d.title=e.target.value;ap(g1,ti);
+  const g2=div('form-group');ap(g2,el('label','','Ikon'));
+  const em=div('sp-emo');SP_EMOJI.forEach(e=>em.appendChild(btn(d.emoji===e?'on':'',e,()=>{d.emoji=e;render();})));ap(g2,em);
+  const g3=div('form-group');ap(g3,el('label','','Warna'));
+  const sw=div('sp-sw');SP_COLORS.forEach(c=>{const b=btn(d.color===c?'on':'','',()=>{d.color=c;render();});b.style.background=c;b.style.color=c;sw.appendChild(b);});ap(g3,sw);
+  const g4=div('form-group');ap(g4,el('label','','Tahap-tahap (urut dari awal) & poin tiap tahap'));
+  d.steps.forEach((s,i)=>{
+    const r=div('sp-step-edit');
+    const ti2=inp('t',{type:'text',placeholder:'Tahap '+(i+1),value:s.title||''});ti2.oninput=e=>s.title=e.target.value;
+    const pi=inp('p',{type:'number',min:'0',inputmode:'numeric',value:String(s.points)});pi.oninput=e=>s.points=e.target.value;
+    const x=btn('x','✕',()=>{d.steps.splice(i,1);render();});if(d.steps.length<=1)x.disabled=true;
+    ap(r,el('span','n',s.done?'✓':String(i+1)),ti2,pi,x);g4.appendChild(r);
+  });
+  const addS=btn('btn btn-secondary','＋ Tambah Tahap',()=>{d.steps.push({id:uid(),title:'',points:10,done:false});render();});
+  addS.style.width='100%';addS.style.marginTop='4px';g4.appendChild(addS);
+  const actions=div('modal-actions');
+  ap(actions,btn('btn btn-secondary','Batal',spCloseModal),btn('btn btn-primary',d.id?'Simpan':'Buat Target',()=>{
+    const title=(d.title||'').trim();
+    const steps=d.steps.map(s=>({...s,title:(s.title||'').trim(),points:spPts(s.points)})).filter(s=>s.title);
+    if(!title){pushToast('⚠️','Nama target masih kosong','Isi dulu target besarnya');return;}
+    if(!steps.length){pushToast('⚠️','Belum ada tahap','Isi minimal 1 tahap');return;}
+    if(d.id){
+      const g=APP.sp.goals.find(x=>x.id===d.id);
+      if(g){Object.assign(g,{title,emoji:d.emoji,color:d.color,steps});
+        // tahap yang sudah selesai: sinkronkan poin/judul di riwayat kalau diedit
+        steps.filter(s=>s.done).forEach(s=>APP.sp.history.filter(h=>h.type==='step'&&h.refId===s.id).forEach(h=>{h.points=s.points;h.title=s.title;h.label=title;h.color=d.color;}));
+      }
+    }else APP.sp.goals.push({id:uid(),createdAt:todayStr(),title,emoji:d.emoji,color:d.color,steps});
+    spSave();APP.showModal=null;APP.spDraft=null;
+    pushToast('🗺️',d.id?'Target diperbarui':'Target dibuat',title);
+  }));
+  ap(box,g1,g2,g3,g4,actions);
+  overlay.onclick=e=>{if(e.target===overlay)spCloseModal();};
+  ap(overlay,box);return overlay;
+}
+</script>
+
 <script>
 // ===== STEP 6: MAIN RENDER + INIT =====
 
@@ -2685,6 +3164,7 @@ function render(){
   // tab content
   switch(APP.tab){
     case 'quests':  container.appendChild(renderQuestTab());break;
+    case 'special': container.appendChild(renderSpecialTab());break;
     case 'events':  container.appendChild(renderEventTab());break;
     case 'rivals':  container.appendChild(renderRivalsTab());break;
     case 'stats':   container.appendChild(renderStatsTab());break;
@@ -2710,6 +3190,9 @@ function render(){
   if(APP.showModal==='sellInvest')    root.appendChild(renderSellInvestModal());
   if(APP.showModal==='sellCollectible') root.appendChild(renderSellCollectibleModal());
   if(APP.showModal==='progressNote')  root.appendChild(renderProgressNoteModal());
+  if(APP.showModal==='spQuest')       root.appendChild(renderSpQuestModal());
+  if(APP.showModal==='spDone')        root.appendChild(renderSpDoneModal());
+  if(APP.showModal==='spGoal')        root.appendChild(renderSpGoalModal());
 
   // toasts
   renderToasts();
